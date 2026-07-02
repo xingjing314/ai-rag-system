@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+rag:
+  top-k: 3
+
+  embedding:
+    endpoint: http://localhost:11434/api/embeddings
+    model: bge-m3
+
+  llm:
+    endpoint: http://localhost:11434/api/generate
+    model: gpt-oss:20b
+
+  chunk:
+    type: markdown
+    max-chars: 300

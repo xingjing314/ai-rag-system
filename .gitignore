@@ -1,0 +1,75 @@
+# =========================
+# Maven / Java build output
+# =========================
+target/
+*.class
+*.jar
+*.war
+*.ear
+
+# =========================
+# IntelliJ IDEA
+# =========================
+.idea/
+*.iml
+*.iws
+
+# =========================
+# VS Code
+# =========================
+.vscode/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Runtime / temp files
+# =========================
+tmp/
+temp/
+*.tmp
+
+# =========================
+# Local environment files
+# =========================
+.env
+.env.*
+application-local.yml
+application-dev-local.yml
+
+# =========================
+# Large / generated data
+# =========================
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# =========================
+# Ollama / Milvus / external runtime
+# 注意：外部运行环境不应提交到项目仓库
+# =========================
+milvus/
+minio/
+etcd/
+
+# =========================
+# Python cache if any
+# =========================
+__pycache__/
+*.pyc
+
+# =========================
+# Generated images or temporary artifacts
+# 如果你把架构图正式放 docs/images，可单独取消忽略
+# =========================
+*.bak
